@@ -1,0 +1,18 @@
+{
+  "active": true,
+  "version": 1,
+  "updated": "2026-12-15",
+  "alt": "Free Delivery on orders over Rs. 1,500",
+  "link": "https://example.com/offer",
+  "target": "_blank",
+  "mobile": {
+    "width": 320,
+    "height": 50,
+    "svg": "<svg viewBox='0 0 320 50' xmlns='http://www.w3.org/2000/svg' width='320' height='50'><defs><linearGradient id='adm' x1='0' y1='0' x2='1' y2='0'><stop offset='0' stop-color='#4f46e5'/><stop offset='1' stop-color='#7c3aed'/></linearGradient></defs><rect width='320' height='50' fill='url(#adm)'/><circle cx='300' cy='10' r='25' fill='#fff' opacity='.06'/><circle cx='20' cy='45' r='20' fill='#fff' opacity='.05'/><g transform='translate(12,10)'><rect width='30' height='30' rx='6' fill='#fff' opacity='.18'/><path d='M15 7v16M7 15h16' stroke='#fff' stroke-width='2.5' stroke-linecap='round'/></g><text x='52' y='21' fill='#fff' font-family='Inter,sans-serif' font-size='11' font-weight='700'>Free Delivery</text><text x='52' y='36' fill='#fff' opacity='.85' font-family='Inter,sans-serif' font-size='9'>On orders over Rs. 1,500 — today!</text><g transform='translate(232,15)'><rect width='76' height='22' rx='11' fill='#fff'/><text x='38' y='15' fill='#4f46e5' font-family='Inter,sans-serif' font-size='9' font-weight='700' text-anchor='middle'>Shop Now →</text></g><text x='4' y='46' fill='#fff' opacity='.5' font-family='Inter,sans-serif' font-size='7' letter-spacing='.5'>AD</text></svg>"
+  },
+  "desktop": {
+    "width": 728,
+    "height": 90,
+    "svg": "<svg viewBox='0 0 728 90' xmlns='http://www.w3.org/2000/svg' width='728' height='90'><defs><linearGradient id='add' x1='0' y1='0' x2='1' y2='0'><stop offset='0' stop-color='#4f46e5'/><stop offset='1' stop-color='#7c3aed'/></linearGradient></defs><rect width='728' height='90' fill='url(#add)'/><circle cx='680' cy='20' r='45' fill='#fff' opacity='.05'/><circle cx='720' cy='75' r='35' fill='#fff' opacity='.07'/><circle cx='40' cy='80' r='30' fill='#fff' opacity='.04'/><g transform='translate(24,20)'><rect width='50' height='50' rx='10' fill='#fff' opacity='.18'/><path d='M25 12v26M12 25h26' stroke='#fff' stroke-width='3.5' stroke-linecap='round'/></g><text x='90' y='40' fill='#fff' font-family='Inter,sans-serif' font-size='22' font-weight='700'>Free Delivery</text><text x='90' y='62' fill='#fff' opacity='.85' font-family='Inter,sans-serif' font-size='13'>On all orders over Rs. 1,500 — today only!</text><g transform='translate(540,28)'><rect width='160' height='34' rx='17' fill='#fff'/><text x='80' y='23' fill='#4f46e5' font-family='Inter,sans-serif' font-size='13' font-weight='700' text-anchor='middle'>Shop Now →</text></g><text x='10' y='84' fill='#fff' opacity='.5' font-family='Inter,sans-serif' font-size='8' letter-spacing='.5'>AD</text></svg>"
+  }
+}
